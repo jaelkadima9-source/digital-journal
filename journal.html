@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galaxy Mood & Scripture Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- COVER PAGE -->
+  <div id="cover-page">
+    <div class="stars-container">
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+    </div>
+    <div class="cover-content">
+      <h1 class="cover-title">Galaxy Mood & Scripture Journal</h1>
+      <p class="cover-subtitle">A Journey Through Moods and Faith</p>
+      <button id="open-journal" class="cosmic-btn">Open Journal</button>
+    </div>
+  </div>
+
+  <!-- JOURNAL CONTAINER -->
+  <div id="journal-container" class="hidden">
+    <div class="space-background">
+      <div class="nebula"></div>
+      <div class="star-dust"></div>
+    </div>
+    
+    <header>
+      <h1>Galaxy Mood & Scripture Journal</h1>
+      <button id="back-to-cover" class="cosmic-btn-small">Back to Cover</button>
+    </header>
+
+    <main>
+      <!-- MOOD SELECTOR SECTION -->
+      <section class="journal-section mood-section">
+        <h2>Today's Mood</h2>
+        <div class="mood-selector-wrapper">
+          <select id="mood-select" class="cosmic-select">
+            <option value="">Select your mood...</option>
+            <option value="joyful">😊 Joyful</option>
+            <option value="anxious">😰 Anxious</option>
+            <option value="grateful">🙏 Grateful</option>
+            <option value="tired">😴 Tired</option>
+            <option value="hopeful">🌟 Hopeful</option>
+            <option value="stressed">😤 Stressed</option>
+            <option value="peaceful">☮️ Peaceful</option>
+          </select>
+        </div>
+      </section>
+
+      <!-- BIBLE VERSE BOX -->
+      <section class="journal-section verse-section">
+        <div id="bible-verse" class="verse-box hidden">
+          <p id="verse-text" class="verse-text"></p>
+          <p id="verse-reference" class="verse-reference"></p>
+        </div>
+      </section>
+
+      <!-- DAILY REFLECTION -->
+      <section class="journal-section reflection-section">
+        <h2>Daily Reflection</h2>
+        <textarea id="daily-reflection" class="cosmic-textarea" placeholder="What's on your heart today? Share your thoughts, feelings, and experiences..."></textarea>
+      </section>
+
+      <!-- GRATITUDE LIST -->
+      <section class="journal-section gratitude-section">
+        <h2>Gratitude List</h2>
+        <ul class="gratitude-list">
+          <li><input type="text" class="cosmic-input gratitude-item" placeholder="I'm grateful for..."></li>
+          <li><input type="text" class="cosmic-input gratitude-item" placeholder="I'm grateful for..."></li>
+          <li><input type="text" class="cosmic-input gratitude-item" placeholder="I'm grateful for..."></li>
+          <li><input type="text" class="cosmic-input gratitude-item" placeholder="I'm grateful for..."></li>
+          <li><input type="text" class="cosmic-input gratitude-item" placeholder="I'm grateful for..."></li>
+        </ul>
+      </section>
+
+      <!-- PRAYER OR AFFIRMATION -->
+      <section class="journal-section prayer-section">
+        <h2>Prayer or Affirmation</h2>
+        <textarea id="prayer-text" class="cosmic-textarea" placeholder="Write your prayer or affirmation..."></textarea>
+      </section>
+
+      <!-- DOODLE/NOTES AREA -->
+      <section class="journal-section doodle-section">
+        <h2>Doodle or Notes</h2>
+        <div class="canvas-container">
+          <canvas id="doodle-canvas" width="700" height="300"></canvas>
+        </div>
+        <div class="canvas-controls">
+          <button id="clear-canvas" class="cosmic-btn-small">Clear Canvas</button>
+          <div class="control-group">
+            <label for="pen-color">Pen Color:</label>
+            <input type="color" id="pen-color" value="#FFFFFF" class="cosmic-color-picker">
+          </div>
+          <div class="control-group">
+            <label for="pen-size">Pen Size:</label>
+            <input type="range" id="pen-size" min="1" max="10" value="3" class="cosmic-range">
+            <span id="pen-size-value">3</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SAVE ENTRY BUTTON -->
+      <div class="save-container">
+        <button id="save-entry" class="cosmic-btn">Save Entry</button>
+      </div>
+
+      <!-- PREVIOUS ENTRIES -->
+      <section class="journal-section entries-section">
+        <h2>Previous Entries</h2>
+        <div id="entries-container"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>✨ Galaxy Mood & Scripture Journal ✨</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
